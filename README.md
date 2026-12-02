@@ -75,4 +75,4 @@ This experiment helped me understand the fundamentals of Arduino programming and
 **Project Type:** Beginner Embedded Systems Experiment  
 **Hardware Status:** Simulated using Wokwi; no physical hardware implementation.
 ## Simulation Screenshot
-![Arduino LED Blinking Simulation](wokwi-led-blink.png)
+![Arduino LED Blinking Simulation](wokwi-led-blinking.png)
