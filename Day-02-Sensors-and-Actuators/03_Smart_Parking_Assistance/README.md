@@ -21,3 +21,5 @@ Tinkercad Circuits
 
 ### Learning Outcome
 Learned how to combine a sensor and an actuator to build a basic obstacle-warning system using conditional statements.
+## Simulation Demonstration
+[Watch Smart Parking Assistance Demo](parking_assistance_demo.mp4.mp4)
