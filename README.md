@@ -1,78 +1,99 @@
-# arduino-led-blink
-LED blinking experiment using Arduino UNO and Embedded C
-# Arduino LED Blinking
+# Arduino Projects & Embedded Systems Portfolio
 
-## Project Overview
-This is my first Embedded Systems practical project using Arduino UNO. The objective is to understand digital output control and basic Embedded C programming through an LED blinking experiment.
+Welcome to my Arduino and Embedded Systems project repository!
 
-## Objective
-To program an Arduino UNO to turn an LED ON and OFF at specified time intervals using digital output signals.
+I'm an Electronics and Communication Engineering student specializing in Data Science, currently exploring Embedded Systems, Arduino programming, IoT and sensor-based applications.
 
-## Components Used
-- Arduino UNO R3
-- Built-in LED connected to digital pin 13
-- Wokwi Arduino Simulator
+This repository documents my practical learning journey, experiments, simulations and projects developed while learning embedded programming and hardware interfacing.
 
-## Software Used
-- Arduino IDE-compatible programming environment
-- Wokwi Online Simulator
+## 🚀 My Projects
 
-## Arduino Code
+### 1. Smart Classroom Monitoring System – Day 3
 
-```cpp
-void setup() {
-    pinMode(13, OUTPUT);
-}
+**Technologies:** Arduino UNO, DHT22, LDR, PIR, Wokwi
 
-void loop() {
-    digitalWrite(13, HIGH);
-    delay(1000);
+An integrated sensor monitoring system that collects classroom environmental information.
 
-    digitalWrite(13, LOW);
-    delay(1000);
-}
-```
+Features:
+- Temperature and humidity monitoring.
+- Light intensity measurement.
+- Motion detection.
+- Multiple sensor integration.
+- Real-time Serial Monitor output.
 
-## Code Explanation
+[View Project →](Day-03-Smart-Classroom-Monitoring/)
 
-- `setup()` executes once when the Arduino starts.
-- `pinMode(13, OUTPUT)` configures digital pin 13 as an output.
-- `loop()` repeatedly executes the instructions.
-- `digitalWrite(13, HIGH)` turns the LED ON.
-- `delay(1000)` waits for one second.
-- `digitalWrite(13, LOW)` turns the LED OFF.
-- The second `delay(1000)` keeps the LED OFF for one second.
+[View Wokwi Simulation →](https://wokwi.com/projects/482465177647034369)
 
-## Working Principle
+### 2. Sensors and Actuators – Day 2
 
-The Arduino UNO sends HIGH and LOW digital signals to pin 13.
+**Technologies:** Arduino UNO, HC-SR04, LEDs, Push Buttons, Buzzer, Tinkercad
 
-The LED turns ON when the pin is HIGH and turns OFF when the pin is LOW.
+Practical experiments involving digital inputs, sensors and actuators.
 
-This process repeats continuously.
+Experiments:
+- Button and LED interfacing.
+- Ultrasonic distance measurement.
+- Smart Parking Assistance System.
 
-## Simulation Results
+[View Project →](Day-02-Sensors-and-Actuators/)
 
-The program was successfully simulated using Wokwi.
+### 3. Arduino Fundamentals – Day 1
 
-The LED blinks continuously with:
-- ON duration: 1 second
-- OFF duration: 1 second
+**Technologies:** Arduino UNO, Embedded C, LED, Tinkercad
 
-## Concepts Learned
+My first practical Arduino experiment, focusing on embedded systems fundamentals and LED blinking.
 
-1. Arduino UNO fundamentals.
-2. Digital input and output.
-3. GPIO pin configuration.
-4. `setup()` and `loop()` functions.
-5. `pinMode()` and `digitalWrite()`.
-6. Program execution using delays.
+Concepts learned:
+- Arduino UNO fundamentals.
+- Digital input and output.
+- GPIO pins.
+- Basic Embedded C programming.
+- `setup()` and `loop()` functions.
+- LED interfacing and current-limiting resistors.
 
-## Learning Outcome
+[View Project →](Day-01-Arduino-Fundamentals/)
 
-This experiment helped me understand the fundamentals of Arduino programming and digital output control.
+---
 
-**Project Type:** Beginner Embedded Systems Experiment  
-**Hardware Status:** Simulated using Wokwi; no physical hardware implementation.
-## Simulation Screenshot
-![Arduino LED Blinking Simulation](wokwi-led-blinking.png)
+## 🛠️ Technical Skills
+
+Currently learning and practising:
+
+- Arduino programming
+- Embedded C fundamentals
+- Sensor interfacing
+- Digital and analog electronics
+- Basic Python programming
+- Basic SQL
+
+## 💻 Tools and Platforms
+
+- Arduino IDE
+- Wokwi
+- Tinkercad Circuits
+- GitHub
+- VS Code
+
+## 🎯 Learning Goals
+
+My current focus is to develop practical knowledge in:
+
+- Embedded Systems
+- Internet of Things (IoT)
+- Microcontrollers
+- Sensor-based automation
+- ESP32 and wireless communication
+- Data collection and analysis
+
+## 📈 My Learning Journey
+
+This repository will continue to grow as I complete more experiments, improve existing projects and develop integrated embedded systems applications.
+
+Each project represents a step forward in my engineering learning journey.
+
+---
+
+**Field:** Electronics and Communication Engineering  
+**Specialization:** Data Science  
+**Interests:** Embedded Systems | IoT | Electronics | Automation
