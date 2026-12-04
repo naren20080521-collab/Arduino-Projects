@@ -63,4 +63,32 @@ The project was developed and tested using Wokwi.
 **Wokwi Simulation:**  
 https://wokwi.com/projects/482465177647034369
 
-## 8. Project
+## 8. Project Screenshots
+
+### Integrated Circuit
+![Integrated Circuit](screenshots/integrated_circuit.png)
+
+### Serial Monitor Output
+![Serial Monitor](screenshots/serial_monitor.png)
+
+## 9. Learning Outcomes
+
+Through this experiment, I learned:
+
+- Interfacing multiple sensors with Arduino UNO.
+- Understanding analog and digital sensor outputs.
+- Using external sensor libraries.
+- Reading sensor values using analogRead() and digitalRead().
+- Integrating multiple sensor programs into one application.
+- Debugging incorrect pin assignments and sensor readings.
+
+## 10. Current Project Status
+
+Successfully completed the initial integration of DHT22, LDR and PIR sensors.
+
+**Note:** This is a simulation-based implementation. Physical hardware testing and further data analytics integration are planned as future development stages.
+
+---
+
+**Project Domain:** Embedded Systems and IoT  
+**Development Platform:** Arduino UNO and Wokwi
